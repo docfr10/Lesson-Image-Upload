@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Lesson-Image-Upload</string>
+    <string name="pick_image">Выбрать картинку</string>
+    <string name="upload">Загрузить на ImgBB</string>
+    <string name="uploading">Загрузка…</string>
+    <string name="copy_link">Скопировать ссылку</string>
+    <string name="no_api_key">Не указан IMGBB_API_KEY. Добавьте его в local.properties.</string>
+</resources>
